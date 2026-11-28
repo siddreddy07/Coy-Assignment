@@ -1,0 +1,27 @@
+# private notes
+project.md
+plan.md
+
+# dependencies
+node_modules/
+
+# environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# build output
+dist/
+build/
+.next/
+out/
+coverage/
+
+# logs
+*.log
+
+# editor and system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
