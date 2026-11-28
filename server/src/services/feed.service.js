@@ -1,5 +1,5 @@
-import { readData } from "./fileService.js";
-import { hasSwiped } from "./swipeService.js";
+import { readData } from "./file.service.js";
+import { hasSwiped } from "./swipe.service.js";
 
 // all profiles the user has not swiped on yet
 export function getFeedProfiles() {

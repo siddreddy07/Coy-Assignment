@@ -1,5 +1,5 @@
 import express from "express";
-import { getFeed } from "../controllers/feedController.js";
+import { getFeed } from "../controllers/feed.controller.js";
 
 const router = express.Router();
 
