@@ -1,0 +1,418 @@
+[
+  {
+    "id": 1,
+    "name": "Aanya",
+    "age": 22,
+    "photo": "https://picsum.photos/seed/profile1/400/500",
+    "bio": "Chai first, plans later.",
+    "city": "Pune",
+    "interests": [
+      "Music",
+      "Travel",
+      "Photography"
+    ]
+  },
+  {
+    "id": 2,
+    "name": "Rohan",
+    "age": 24,
+    "photo": "https://picsum.photos/seed/profile2/400/500",
+    "bio": "Weekend trekker, weekday coder.",
+    "city": "Bengaluru",
+    "interests": [
+      "Trekking",
+      "Coding",
+      "Coffee"
+    ]
+  },
+  {
+    "id": 3,
+    "name": "Meera",
+    "age": 23,
+    "photo": "https://picsum.photos/seed/profile3/400/500",
+    "bio": "I will recommend a book you did not ask for.",
+    "city": "Mumbai",
+    "interests": [
+      "Reading",
+      "Writing",
+      "Cafes"
+    ]
+  },
+  {
+    "id": 4,
+    "name": "Kabir",
+    "age": 25,
+    "photo": "https://picsum.photos/seed/profile4/400/500",
+    "bio": "Guitar player who knows more than three songs.",
+    "city": "Delhi",
+    "interests": [
+      "Music",
+      "Football",
+      "Movies"
+    ]
+  },
+  {
+    "id": 5,
+    "name": "Ishita",
+    "age": 21,
+    "photo": "https://picsum.photos/seed/profile5/400/500",
+    "bio": "Biryani loyalist and amateur baker.",
+    "city": "Hyderabad",
+    "interests": [
+      "Baking",
+      "Food",
+      "Dancing"
+    ]
+  },
+  {
+    "id": 6,
+    "name": "Arjun",
+    "age": 23,
+    "photo": "https://picsum.photos/seed/profile6/400/500",
+    "bio": "Early morning runs and late night playlists.",
+    "city": "Chennai",
+    "interests": [
+      "Running",
+      "Music",
+      "Fitness"
+    ]
+  },
+  {
+    "id": 7,
+    "name": "Sana",
+    "age": 24,
+    "photo": "https://picsum.photos/seed/profile7/400/500",
+    "bio": "Painting my way through the weekend.",
+    "city": "Kolkata",
+    "interests": [
+      "Art",
+      "Museums",
+      "Poetry"
+    ]
+  },
+  {
+    "id": 8,
+    "name": "Vihaan",
+    "age": 22,
+    "photo": "https://picsum.photos/seed/profile8/400/500",
+    "bio": "Surviving on deadlines and cold coffee.",
+    "city": "IIT Bombay",
+    "interests": [
+      "Robotics",
+      "Gaming",
+      "Coffee"
+    ]
+  },
+  {
+    "id": 9,
+    "name": "Diya",
+    "age": 20,
+    "photo": "https://picsum.photos/seed/profile9/400/500",
+    "bio": "Dog person. This is not up for debate.",
+    "city": "Christ University",
+    "interests": [
+      "Dogs",
+      "Volunteering",
+      "Movies"
+    ]
+  },
+  {
+    "id": 10,
+    "name": "Aditya",
+    "age": 26,
+    "photo": "https://picsum.photos/seed/profile10/400/500",
+    "bio": "Cooking is my favourite way to switch off.",
+    "city": "Gurugram",
+    "interests": [
+      "Cooking",
+      "Travel",
+      "Cricket"
+    ]
+  },
+  {
+    "id": 11,
+    "name": "Priya",
+    "age": 25,
+    "photo": "https://picsum.photos/seed/profile11/400/500",
+    "bio": "Old forts, new stories.",
+    "city": "Jaipur",
+    "interests": [
+      "History",
+      "Photography",
+      "Travel"
+    ]
+  },
+  {
+    "id": 12,
+    "name": "Neil",
+    "age": 24,
+    "photo": "https://picsum.photos/seed/profile12/400/500",
+    "bio": "Beach cleanups and sunset swims.",
+    "city": "Goa",
+    "interests": [
+      "Swimming",
+      "Environment",
+      "Surfing"
+    ]
+  },
+  {
+    "id": 13,
+    "name": "Tara",
+    "age": 23,
+    "photo": "https://picsum.photos/seed/profile13/400/500",
+    "bio": "Looking for someone to split dessert with.",
+    "city": "Chandigarh",
+    "interests": [
+      "Food",
+      "Yoga",
+      "Music"
+    ]
+  },
+  {
+    "id": 14,
+    "name": "Dev",
+    "age": 27,
+    "photo": "https://picsum.photos/seed/profile14/400/500",
+    "bio": "Building small things that work.",
+    "city": "Ahmedabad",
+    "interests": [
+      "Startups",
+      "Cycling",
+      "Podcasts"
+    ]
+  },
+  {
+    "id": 15,
+    "name": "Riya",
+    "age": 22,
+    "photo": "https://picsum.photos/seed/profile15/400/500",
+    "bio": "Quiz nights are my cardio.",
+    "city": "BITS Pilani",
+    "interests": [
+      "Quizzing",
+      "Chess",
+      "Reading"
+    ]
+  },
+  {
+    "id": 16,
+    "name": "Yash",
+    "age": 23,
+    "photo": "https://picsum.photos/seed/profile16/400/500",
+    "bio": "Street food map in my head.",
+    "city": "Indore",
+    "interests": [
+      "Food",
+      "Biking",
+      "Comedy"
+    ]
+  },
+  {
+    "id": 17,
+    "name": "Ananya",
+    "age": 24,
+    "photo": "https://picsum.photos/seed/profile17/400/500",
+    "bio": "Rainy days, filter coffee and a good film.",
+    "city": "Kochi",
+    "interests": [
+      "Movies",
+      "Coffee",
+      "Writing"
+    ]
+  },
+  {
+    "id": 18,
+    "name": "Karan",
+    "age": 26,
+    "photo": "https://picsum.photos/seed/profile18/400/500",
+    "bio": "Gym in the morning, stand-up at night.",
+    "city": "Noida",
+    "interests": [
+      "Fitness",
+      "Comedy",
+      "Football"
+    ]
+  },
+  {
+    "id": 19,
+    "name": "Zoya",
+    "age": 25,
+    "photo": "https://picsum.photos/seed/profile19/400/500",
+    "bio": "Fluent in sarcasm and Urdu poetry.",
+    "city": "Lucknow",
+    "interests": [
+      "Poetry",
+      "Theatre",
+      "Food"
+    ]
+  },
+  {
+    "id": 20,
+    "name": "Manav",
+    "age": 22,
+    "photo": "https://picsum.photos/seed/profile20/400/500",
+    "bio": "Will beat you at table tennis.",
+    "city": "VIT Vellore",
+    "interests": [
+      "Table Tennis",
+      "Anime",
+      "Gaming"
+    ]
+  },
+  {
+    "id": 21,
+    "name": "Nisha",
+    "age": 23,
+    "photo": "https://picsum.photos/seed/profile21/400/500",
+    "bio": "Plants are my roommates.",
+    "city": "Mysuru",
+    "interests": [
+      "Gardening",
+      "Art",
+      "Yoga"
+    ]
+  },
+  {
+    "id": 22,
+    "name": "Reyansh",
+    "age": 24,
+    "photo": "https://picsum.photos/seed/profile22/400/500",
+    "bio": "Chasing clear skies with a telescope.",
+    "city": "Nagpur",
+    "interests": [
+      "Astronomy",
+      "Science",
+      "Camping"
+    ]
+  },
+  {
+    "id": 23,
+    "name": "Kavya",
+    "age": 21,
+    "photo": "https://picsum.photos/seed/profile23/400/500",
+    "bio": "Debater by day, dancer by evening.",
+    "city": "Delhi University",
+    "interests": [
+      "Debate",
+      "Dancing",
+      "Fashion"
+    ]
+  },
+  {
+    "id": 24,
+    "name": "Samar",
+    "age": 27,
+    "photo": "https://picsum.photos/seed/profile24/400/500",
+    "bio": "Happiest somewhere above the clouds.",
+    "city": "Dehradun",
+    "interests": [
+      "Trekking",
+      "Camping",
+      "Photography"
+    ]
+  },
+  {
+    "id": 25,
+    "name": "Aisha",
+    "age": 24,
+    "photo": "https://picsum.photos/seed/profile25/400/500",
+    "bio": "Designer who judges fonts kindly.",
+    "city": "Bhopal",
+    "interests": [
+      "Design",
+      "Art",
+      "Cats"
+    ]
+  },
+  {
+    "id": 26,
+    "name": "Om",
+    "age": 23,
+    "photo": "https://picsum.photos/seed/profile26/400/500",
+    "bio": "Cricket stats are my love language.",
+    "city": "Surat",
+    "interests": [
+      "Cricket",
+      "Data",
+      "Movies"
+    ]
+  },
+  {
+    "id": 27,
+    "name": "Naina",
+    "age": 26,
+    "photo": "https://picsum.photos/seed/profile27/400/500",
+    "bio": "Slow mornings and long walks.",
+    "city": "Shimla",
+    "interests": [
+      "Hiking",
+      "Reading",
+      "Baking"
+    ]
+  },
+  {
+    "id": 28,
+    "name": "Ira",
+    "age": 22,
+    "photo": "https://picsum.photos/seed/profile28/400/500",
+    "bio": "Med student looking for a study break.",
+    "city": "Manipal",
+    "interests": [
+      "Medicine",
+      "Music",
+      "Badminton"
+    ]
+  },
+  {
+    "id": 29,
+    "name": "Harsh",
+    "age": 25,
+    "photo": "https://picsum.photos/seed/profile29/400/500",
+    "bio": "Weekend rides with no fixed route.",
+    "city": "Coimbatore",
+    "interests": [
+      "Biking",
+      "Travel",
+      "Food"
+    ]
+  },
+  {
+    "id": 30,
+    "name": "Mira",
+    "age": 23,
+    "photo": "https://picsum.photos/seed/profile30/400/500",
+    "bio": "Salt air, sketchbook, repeat.",
+    "city": "Visakhapatnam",
+    "interests": [
+      "Art",
+      "Swimming",
+      "Travel"
+    ]
+  },
+  {
+    "id": 31,
+    "name": "Aarav",
+    "age": 24,
+    "photo": "https://picsum.photos/seed/profile31/400/500",
+    "bio": "Open source fan and terrible singer.",
+    "city": "NIT Trichy",
+    "interests": [
+      "Coding",
+      "Karaoke",
+      "Chess"
+    ]
+  },
+  {
+    "id": 32,
+    "name": "Pooja",
+    "age": 25,
+    "photo": "https://picsum.photos/seed/profile32/400/500",
+    "bio": "Ask me about the best fish curry in town.",
+    "city": "Mangaluru",
+    "interests": [
+      "Cooking",
+      "Beaches",
+      "Music"
+    ]
+  }
+]
