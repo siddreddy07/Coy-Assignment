@@ -1,4 +1,5 @@
 import { MapPin } from "lucide-react"
+import { motion } from "motion/react"
 import Image from "next/image"
 
 import type { Profile } from "@/lib/types"
@@ -13,7 +14,11 @@ export function ProfileCard({ profile }: { profile: Profile }) {
   const hiddenCount = profile.interests.length - shownInterests.length
 
   return (
-    <article className="relative mx-auto aspect-4/5 max-h-[calc(100svh-18rem)] min-h-72 w-full max-w-80 overflow-hidden rounded-3xl border-2 border-ink bg-lilac shadow-[4px_4px_0_var(--color-ink)]">
+    <motion.article
+      drag="x"
+      dragConstraints={{ left: 0, right: 0 }}
+      className="relative mx-auto aspect-4/5 max-h-[calc(100svh-18rem)] min-h-72 w-full max-w-80 overflow-hidden rounded-3xl border-2 border-ink bg-lilac shadow-[4px_4px_0_var(--color-ink)]"
+    >
       {/* the photo covers the whole card */}
       <Image
         src={profile.photo}
@@ -22,6 +27,8 @@ export function ProfileCard({ profile }: { profile: Profile }) {
         height={500}
         loading="eager"
         unoptimized
+        // stops the browser dragging the photo on its own, so the card moves
+        draggable={false}
         className="absolute inset-0 size-full object-cover object-top"
       />
 
@@ -51,6 +58,6 @@ export function ProfileCard({ profile }: { profile: Profile }) {
           )}
         </ul>
       </div>
-    </article>
+    </motion.article>
   )
 }

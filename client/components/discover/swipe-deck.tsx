@@ -58,6 +58,17 @@ export function SwipeDeck() {
     )
   }
 
-  // only one card is shown at a time
-  return <ProfileCard profile={profiles[12]} />
+  return (
+    <div className="grid grid-cols-1 place-items-center">
+      {profiles.map((profile) => (
+        <div
+          key={profile.id}
+          className="w-full"
+          style={{ gridRow: 1, gridColumn: 1 }}
+        >
+          <ProfileCard profile={profile} />
+        </div>
+      ))}
+    </div>
+  )
 }
