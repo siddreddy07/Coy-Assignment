@@ -1,8 +1,24 @@
 # Coy Discover
 
+**Assignment ~ Siddharth Reddy**
+
 A swipe-based "Discover" tab. A match happens only when both people like each other, and the app never shows who liked you before that.
 
 **Built with:** Next.js, Tailwind CSS, shadcn/ui and Motion on the frontend. Node.js and Express on the backend, with JSON files instead of a database.
+
+## Screenshots
+
+### Mobile
+
+| Discover | It's a match! | Matches |
+| :---: | :---: | :---: |
+| <img src="https://res.cloudinary.com/dtgf2auzt/image/upload/v1795947690/iPhone-14-PRO-localhost_omxa9l.png" alt="Discover tab on a phone" width="250"> | <img src="https://res.cloudinary.com/dtgf2auzt/image/upload/v1795947689/iPhone-14-PRO-localhost_1_esazda.png" alt="It's a match screen on a phone" width="250"> | <img src="https://res.cloudinary.com/dtgf2auzt/image/upload/v1795947689/iPhone-14-PRO-localhost_2_eh66w7.png" alt="Matches tab on a phone" width="250"> |
+
+### Desktop: like and pass
+
+| Like (green) | Pass (red) |
+| :---: | :---: |
+| <img src="https://res.cloudinary.com/dtgf2auzt/image/upload/c_crop,x_614,y_152,w_620,h_630/v1795947755/Screenshot_2026-11-29_154903_zbbjgv.png" alt="Swiping right to like on desktop" width="380"> | <img src="https://res.cloudinary.com/dtgf2auzt/image/upload/c_crop,x_614,y_152,w_620,h_630/v1795947755/Screenshot_2026-11-29_154845_jtkujj.png" alt="Swiping left to pass on desktop" width="380"> |
 
 ## Run it
 
