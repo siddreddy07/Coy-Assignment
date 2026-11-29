@@ -23,7 +23,7 @@ export function TabBar() {
               <Link
                 href={href}
                 aria-current={isActive ? "page" : undefined}
-                className={`group flex flex-col items-center gap-1 py-2.5 text-xs font-bold outline-none ${
+                className={`group flex flex-col items-center gap-1 py-2.5 text-xs md:text-sm font-bold outline-none ${
                   isActive ? "text-ink" : "text-grey"
                 }`}
               >
@@ -34,7 +34,7 @@ export function TabBar() {
                       : "border-transparent"
                   }`}
                 >
-                  <Icon className="size-5" aria-hidden="true" />
+                  <Icon className="size-5 md:size-6" aria-hidden="true" />
                 </span>
                 {label}
               </Link>
