@@ -25,3 +25,10 @@ coverage/
 .idea/
 .DS_Store
 Thumbs.db
+
+# design reference screenshots
+references/
+
+# AI tool instruction files
+AGENTS.md
+CLAUDE.md
