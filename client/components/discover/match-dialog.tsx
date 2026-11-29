@@ -14,19 +14,8 @@ import {
 } from "@/components/ui/dialog"
 import type { Profile } from "@/lib/types"
 
-// where each little dot flies to, measured from the heart
-const dots = [
-  { x: -150, y: -70, colour: "bg-pink" },
-  { x: -90, y: -120, colour: "bg-peach" },
-  { x: 0, y: -140, colour: "bg-pink" },
-  { x: 100, y: -115, colour: "bg-blush" },
-  { x: 150, y: -60, colour: "bg-pink" },
-  { x: -140, y: 70, colour: "bg-blush" },
-  { x: 145, y: 75, colour: "bg-peach" },
-]
-
-const avatarStyle =
-  "flex size-32 items-center justify-center overflow-hidden rounded-full border-2 border-ink shadow-[4px_4px_0_var(--color-ink)] sm:size-36"
+const circleStyle =
+  "flex size-28 items-center justify-center overflow-hidden rounded-full border-2 border-ink"
 
 // seconds before the match screen closes on its own
 const closeAfterSeconds = 15
@@ -46,7 +35,7 @@ function KeepSwipingButton({ onClose }: { onClose: () => void }) {
   }, [secondsLeft, onClose])
 
   return (
-    <DialogClose className="flex-1 cursor-pointer rounded-full border-2 border-ink bg-pink px-6 py-3 text-base font-bold tabular-nums shadow-[3px_3px_0_var(--color-ink)] outline-none focus-visible:ring-3 focus-visible:ring-pink/50 active:translate-y-px">
+    <DialogClose className="flex-1 cursor-pointer rounded-full bg-ink py-3 text-base font-bold text-background tabular-nums outline-none focus-visible:ring-3 focus-visible:ring-background active:translate-y-px">
       Keep swiping ({secondsLeft}s)
     </DialogClose>
   )
@@ -64,90 +53,76 @@ export function MatchDialog({ profile, onClose }: MatchDialogProps) {
       {/* these classes remove the usual box and fill the whole screen */}
       <DialogContent
         showCloseButton={false}
-        className="top-0 left-0 h-svh w-full max-w-none translate-x-0 translate-y-0 content-center justify-items-center gap-8 overflow-hidden rounded-none bg-lilac p-6 text-center text-ink ring-0 sm:max-w-none"
+        className="top-0 left-0 h-svh w-full max-w-none translate-x-0 translate-y-0 content-center justify-items-center gap-0 overflow-x-hidden overflow-y-auto rounded-none bg-pink p-6 text-center text-ink ring-0 sm:max-w-none"
       >
         {profile && (
           // turns movement off for people who ask their device for less motion
           <MotionConfig reducedMotion="user">
-            <DialogTitle className="flex items-center gap-2 text-4xl font-extrabold tracking-tight">
-              It&apos;s a match!
-              {/* the two dots from the Coy home screen */}
-              <span aria-hidden="true" className="flex gap-1">
-                <span className="size-4 rounded-full border-2 border-ink bg-pink" />
-                <span className="size-4 rounded-full border-2 border-ink bg-pink" />
-              </span>
-            </DialogTitle>
-
+            {/* you and your match, joined by a heart */}
             <div className="relative flex justify-center">
               <motion.div
                 initial={{ x: -120, opacity: 0 }}
                 animate={{ x: 0, opacity: 1 }}
                 transition={{ type: "spring", bounce: 0.4, duration: 0.8 }}
-                className="flex flex-col items-center gap-3"
+                className={`${circleStyle} bg-blush`}
               >
-                <div className={`${avatarStyle} bg-peach`}>
-                  <UserRound className="size-16" aria-hidden="true" />
-                </div>
-                <p className="text-lg font-bold">You</p>
+                <UserRound className="size-14" aria-hidden="true" />
               </motion.div>
 
               <motion.div
                 initial={{ x: 120, opacity: 0 }}
                 animate={{ x: 0, opacity: 1 }}
                 transition={{ type: "spring", bounce: 0.4, duration: 0.8 }}
-                className="-ml-4 flex flex-col items-center gap-3"
+                className={`${circleStyle} -ml-3 bg-sky`}
               >
-                <div className={`${avatarStyle} bg-blush`}>
-                  <Image
-                    src={profile.photo}
-                    alt={`Photo of ${profile.name}`}
-                    width={144}
-                    height={144}
-                    unoptimized
-                    className="size-full object-cover object-top"
-                  />
-                </div>
-                <p className="text-lg font-bold">{profile.name}</p>
+                <Image
+                  src={profile.photo}
+                  alt={`Photo of ${profile.name}`}
+                  width={112}
+                  height={112}
+                  unoptimized
+                  className="size-full object-cover object-top"
+                />
               </motion.div>
 
-              {/* heart and dots, placed where the two circles meet */}
+              {/* placed where the two circles meet */}
               <div
                 aria-hidden="true"
-                className="absolute top-16 left-1/2 -translate-x-1/2 -translate-y-1/2 sm:top-18"
+                className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2"
               >
-                {dots.map((dot) => (
-                  <motion.span
-                    key={`${dot.x},${dot.y}`}
-                    initial={{ x: 0, y: 0, opacity: 1 }}
-                    animate={{ x: dot.x, y: dot.y, opacity: 0 }}
-                    transition={{ delay: 0.4, duration: 0.9, ease: "easeOut" }}
-                    className={`absolute top-5 left-5 size-3.5 rounded-full border-2 border-ink ${dot.colour}`}
-                  />
-                ))}
                 <motion.div
                   initial={{ scale: 0 }}
                   animate={{ scale: 1 }}
                   transition={{ delay: 0.35, type: "spring", bounce: 0.6 }}
-                  className="relative flex size-14 items-center justify-center rounded-full border-2 border-ink bg-pink shadow-[2px_2px_0_var(--color-ink)]"
+                  className="flex size-10 items-center justify-center rounded-full border-2 border-ink bg-pink"
                 >
-                  <Heart className="size-7 fill-white" />
+                  <Heart className="size-5 fill-blush text-blush" />
                 </motion.div>
               </div>
             </div>
 
-            <DialogDescription className="text-base text-ink">
-              You and {profile.name} like each other.
+            <DialogTitle className="mt-8 text-5xl font-extrabold tracking-tight">
+              It&apos;s a match!
+            </DialogTitle>
+
+            <DialogDescription className="mt-4 text-base font-medium text-ink sm:text-xl">
+              You and {profile.name} added each other.
             </DialogDescription>
 
-            <div className="flex w-full max-w-80 items-center gap-3">
+            <div className="mt-7 flex w-full max-w-90 items-center gap-3">
               {/* the key restarts the countdown for each new match */}
               <KeepSwipingButton key={profile.id} onClose={onClose} />
-              {/* only an icon for now, there is no chat to open */}
+              {/* only a label for now, there is no chat to open */}
               <span
                 aria-hidden="true"
-                className="flex size-13 items-center justify-center rounded-full border-2 border-ink bg-background shadow-[3px_3px_0_var(--color-ink)]"
+                className="flex items-center gap-2 rounded-full border-2 border-ink bg-background px-5 py-2.5"
               >
-                <MessageCircle className="size-6" />
+                <MessageCircle className="size-5" />
+                {/* the Coy logo from the Discover page */}
+                <span className="text-xl leading-6 font-extrabold tracking-tight">
+                  coy
+                  <span className="ml-0.5 inline-block size-1.5 rounded-full bg-pink" />
+                </span>
               </span>
             </div>
           </MotionConfig>
