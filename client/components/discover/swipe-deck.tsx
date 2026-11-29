@@ -5,6 +5,7 @@ import { useEffect, useState } from "react"
 import { EmptyState } from "@/components/discover/empty-state"
 import { ProfileCard } from "@/components/discover/profile-card"
 import { ProfileCardSkeleton } from "@/components/discover/profile-card-skeleton"
+import { SwipeButtons } from "@/components/discover/swipe-buttons"
 import { getFeed } from "@/lib/api"
 import type { Profile } from "@/lib/types"
 
@@ -12,6 +13,8 @@ export function SwipeDeck() {
   const [profiles, setProfiles] = useState<Profile[]>([])
   const [isLoading, setIsLoading] = useState(true)
   const [hasError, setHasError] = useState(false)
+  // the button that was clicked, kept until the top card has moved away
+  const [buttonAction, setButtonAction] = useState<"like" | "pass" | null>(null)
   // changing this number loads the feed again
   const [attempt, setAttempt] = useState(0)
 
@@ -26,6 +29,13 @@ export function SwipeDeck() {
     setIsLoading(true)
     setHasError(false)
     setAttempt(attempt + 1)
+  }
+
+  // removes the profile from the list, so the card under it is now on top.
+  // This is only in memory for now, nothing is sent to the backend.
+  function handleSwipe(profileId: number) {
+    setProfiles((list) => list.filter((profile) => profile.id !== profileId))
+    setButtonAction(null)
   }
 
   if (isLoading) {
@@ -51,24 +61,39 @@ export function SwipeDeck() {
 
   if (profiles.length === 0) {
     return (
-      <EmptyState
-        title="No profiles left"
-        message="You have seen everyone for now. Check back later."
-      />
+      <div className="flex h-[60vh] w-full items-center justify-center">
+        <EmptyState
+          title="No profiles left"
+          message="You have seen everyone for now. Check back later."
+        />
+      </div>
     )
   }
 
+  // the last card is drawn last, so it is the one on top
+  const topProfile = profiles[profiles.length - 1]
+
   return (
-    <div className="grid grid-cols-1 place-items-center">
-      {profiles.map((profile) => (
-        <div
-          key={profile.id}
-          className="w-full"
-          style={{ gridRow: 1, gridColumn: 1 }}
-        >
-          <ProfileCard profile={profile} />
-        </div>
-      ))}
+    <div className="flex flex-col gap-6">
+      <div className="grid grid-cols-1 place-items-center">
+        {profiles.map((profile) => (
+          <div
+            key={profile.id}
+            className="w-full"
+            style={{ gridRow: 1, gridColumn: 1 }}
+          >
+            <ProfileCard
+              profile={profile}
+              onSwipe={handleSwipe}
+              buttonAction={profile.id === topProfile.id ? buttonAction : null}
+            />
+          </div>
+        ))}
+      </div>
+      <SwipeButtons
+        onDismiss={() => setButtonAction("pass")}
+        onLike={() => setButtonAction("like")}
+      />
     </div>
   )
 }
