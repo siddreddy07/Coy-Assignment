@@ -1,15 +1,18 @@
-import { Geist, Geist_Mono } from "next/font/google"
+import type { Metadata } from "next"
+import { Bricolage_Grotesque } from "next/font/google"
 
 import "./globals.css"
-import { ThemeProvider } from "@/components/theme-provider"
-import { cn } from "@/lib/utils";
+import { TabBar } from "@/components/tab-bar"
 
-const geist = Geist({subsets:['latin'],variable:'--font-sans'})
-
-const fontMono = Geist_Mono({
+const bricolage = Bricolage_Grotesque({
   subsets: ["latin"],
-  variable: "--font-mono",
+  variable: "--font-sans",
 })
+
+export const metadata: Metadata = {
+  title: "Coy Discover",
+  description: "Find out who likes you back.",
+}
 
 export default function RootLayout({
   children,
@@ -17,13 +20,13 @@ export default function RootLayout({
   children: React.ReactNode
 }>) {
   return (
-    <html
-      lang="en"
-      suppressHydrationWarning
-      className={cn("antialiased", fontMono.variable, "font-sans", geist.variable)}
-    >
+    <html lang="en" className={`${bricolage.variable} font-sans antialiased`}>
       <body>
-        <ThemeProvider>{children}</ThemeProvider>
+        {/* bottom padding keeps the content above the tab bar */}
+        <main className="mx-auto flex min-h-svh w-full max-w-[440px] flex-col px-5 pt-6 pb-28">
+          {children}
+        </main>
+        <TabBar />
       </body>
     </html>
   )
