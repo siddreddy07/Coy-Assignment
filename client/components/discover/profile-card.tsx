@@ -10,6 +10,9 @@ const chipColours = ["bg-lilac", "bg-peach", "bg-blush"]
 // the card lists this many interests, the rest are counted as "+2"
 const maxInterests = 3
 
+// how far the card must move to count as a swipe
+const swipeDistance = 40
+
 type ProfileCardProps = {
   profile: Profile
   onSwipe: (profileId: number, action: "like" | "pass") => void
@@ -27,14 +30,19 @@ export function ProfileCard({
 
   const x = useMotionValue(0)
 
-  const opacity = useTransform(x,[-150,0,150],[0,1,0])
-  const rotate = useTransform(x,[-150,150],[-18,18])
+  const opacity = useTransform(x,[-300,0,300],[0,1,0])
+  const rotate = useTransform(x,[-300,300],[-18,18])
 
   // which way the card is being dragged, once it has moved far enough
   const [dragSide, setDragSide] = useState<"left" | "right" | null>(null)
 
+  // set when a drag went far enough, so the card can fly away
+  const [dragAction, setDragAction] = useState<"like" | "pass" | null>(null)
+  // the swipe that is happening, from a button or from a drag
+  const action = buttonAction ?? dragAction
+
   function handleDrag() {
-    if (Math.abs(x.get()) > 40) {
+    if (Math.abs(x.get()) > swipeDistance) {
       setDragSide(x.get() > 0 ? "right" : "left")
     } else {
       setDragSide(null)
@@ -45,36 +53,39 @@ export function ProfileCard({
     setDragSide(null)
 
     // right is a like, left is a pass, a small drag does nothing
-    if (Math.abs(x.get()) > 40) {
-      onSwipe(profile.id, x.get() > 0 ? "like" : "pass")
+    if (Math.abs(x.get()) > swipeDistance) {
+      setDragAction(x.get() > 0 ? "like" : "pass")
     }
   }
 
-  // a button click moves x like a drag does, so the card tilts and fades the same way
+  // slides the card off the screen, then moves on to the next one
   useEffect(() => {
-    if (!buttonAction) {
+    if (!action) {
       return
     }
 
-    const animation = animate(x, buttonAction === "like" ? 150 : -150, {
-      duration: 0.4,
-      onComplete: () => onSwipe(profile.id, buttonAction),
+    const animation = animate(x, action === "like" ? 300 : -300, {
+      duration: 0.35,
+      ease: "easeOut",
+      onComplete: () => onSwipe(profile.id, action),
     })
 
     return () => animation.stop()
-  }, [buttonAction, onSwipe, profile.id, x])
+  }, [action, onSwipe, profile.id, x])
 
-  // the colour to show, from either a button or a drag
+  // the colour to show, from either a swipe in progress or a drag
   let colourSide = dragSide
 
-  if (buttonAction) {
-    colourSide = buttonAction === "like" ? "right" : "left"
+  if (action) {
+    colourSide = action === "like" ? "right" : "left"
   }
 
   return (
     <motion.article
       drag="x"
       dragConstraints={{ left: 0, right: 0 }}
+      // how closely the card follows the finger (1 is exactly)
+      dragElastic={0.8}
       style={{ x, opacity, rotate }}
       onDrag={handleDrag}
       onDragEnd={handleDragEnd}
