@@ -7,6 +7,7 @@ const nextConfig: NextConfig = {
       { source: "/api/:path*", destination: "http://localhost:5000/:path*" },
     ])
   },
+  devIndicators:false
 }
 
 export default nextConfig
