@@ -40,3 +40,15 @@ export async function sendSwipe(
 
   return response.json()
 }
+
+// profiles where both sides liked each other, newest first
+export async function getMatches() {
+  const response = await fetch("/api/matches")
+
+  if (!response.ok) {
+    throw new Error("Could not load matches")
+  }
+
+  const data: { matches: Profile[] } = await response.json()
+  return data.matches
+}
