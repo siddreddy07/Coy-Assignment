@@ -3,7 +3,8 @@
     "id": 1,
     "name": "Aanya",
     "age": 22,
-    "photo": "https://picsum.photos/seed/profile1/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=16",
     "bio": "Chai first, plans later.",
     "city": "Pune",
     "interests": [
@@ -16,7 +17,8 @@
     "id": 2,
     "name": "Rohan",
     "age": 24,
-    "photo": "https://picsum.photos/seed/profile2/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=8",
     "bio": "Weekend trekker, weekday coder.",
     "city": "Bengaluru",
     "interests": [
@@ -29,7 +31,8 @@
     "id": 3,
     "name": "Meera",
     "age": 23,
-    "photo": "https://picsum.photos/seed/profile3/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=49",
     "bio": "I will recommend a book you did not ask for.",
     "city": "Mumbai",
     "interests": [
@@ -42,7 +45,8 @@
     "id": 4,
     "name": "Kabir",
     "age": 25,
-    "photo": "https://picsum.photos/seed/profile4/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=12",
     "bio": "Guitar player who knows more than three songs.",
     "city": "Delhi",
     "interests": [
@@ -55,7 +59,8 @@
     "id": 5,
     "name": "Ishita",
     "age": 21,
-    "photo": "https://picsum.photos/seed/profile5/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=44",
     "bio": "Biryani loyalist and amateur baker.",
     "city": "Hyderabad",
     "interests": [
@@ -68,7 +73,8 @@
     "id": 6,
     "name": "Arjun",
     "age": 23,
-    "photo": "https://picsum.photos/seed/profile6/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=59",
     "bio": "Early morning runs and late night playlists.",
     "city": "Chennai",
     "interests": [
@@ -81,7 +87,8 @@
     "id": 7,
     "name": "Sana",
     "age": 24,
-    "photo": "https://picsum.photos/seed/profile7/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=25",
     "bio": "Painting my way through the weekend.",
     "city": "Kolkata",
     "interests": [
@@ -94,7 +101,8 @@
     "id": 8,
     "name": "Vihaan",
     "age": 22,
-    "photo": "https://picsum.photos/seed/profile8/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=60",
     "bio": "Surviving on deadlines and cold coffee.",
     "city": "IIT Bombay",
     "interests": [
@@ -107,7 +115,8 @@
     "id": 9,
     "name": "Diya",
     "age": 20,
-    "photo": "https://picsum.photos/seed/profile9/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=31",
     "bio": "Dog person. This is not up for debate.",
     "city": "Christ University",
     "interests": [
@@ -120,7 +129,8 @@
     "id": 10,
     "name": "Aditya",
     "age": 26,
-    "photo": "https://picsum.photos/seed/profile10/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=13",
     "bio": "Cooking is my favourite way to switch off.",
     "city": "Gurugram",
     "interests": [
@@ -133,7 +143,8 @@
     "id": 11,
     "name": "Priya",
     "age": 25,
-    "photo": "https://picsum.photos/seed/profile11/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=35",
     "bio": "Old forts, new stories.",
     "city": "Jaipur",
     "interests": [
@@ -146,7 +157,8 @@
     "id": 12,
     "name": "Neil",
     "age": 24,
-    "photo": "https://picsum.photos/seed/profile12/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=54",
     "bio": "Beach cleanups and sunset swims.",
     "city": "Goa",
     "interests": [
@@ -159,7 +171,8 @@
     "id": 13,
     "name": "Tara",
     "age": 23,
-    "photo": "https://picsum.photos/seed/profile13/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=23",
     "bio": "Looking for someone to split dessert with.",
     "city": "Chandigarh",
     "interests": [
@@ -172,7 +185,8 @@
     "id": 14,
     "name": "Dev",
     "age": 27,
-    "photo": "https://picsum.photos/seed/profile14/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=51",
     "bio": "Building small things that work.",
     "city": "Ahmedabad",
     "interests": [
@@ -185,7 +199,8 @@
     "id": 15,
     "name": "Riya",
     "age": 22,
-    "photo": "https://picsum.photos/seed/profile15/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=32",
     "bio": "Quiz nights are my cardio.",
     "city": "BITS Pilani",
     "interests": [
@@ -198,7 +213,8 @@
     "id": 16,
     "name": "Yash",
     "age": 23,
-    "photo": "https://picsum.photos/seed/profile16/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=33",
     "bio": "Street food map in my head.",
     "city": "Indore",
     "interests": [
@@ -211,7 +227,8 @@
     "id": 17,
     "name": "Ananya",
     "age": 24,
-    "photo": "https://picsum.photos/seed/profile17/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=5",
     "bio": "Rainy days, filter coffee and a good film.",
     "city": "Kochi",
     "interests": [
@@ -224,7 +241,8 @@
     "id": 18,
     "name": "Karan",
     "age": 26,
-    "photo": "https://picsum.photos/seed/profile18/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=56",
     "bio": "Gym in the morning, stand-up at night.",
     "city": "Noida",
     "interests": [
@@ -237,7 +255,8 @@
     "id": 19,
     "name": "Zoya",
     "age": 25,
-    "photo": "https://picsum.photos/seed/profile19/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=38",
     "bio": "Fluent in sarcasm and Urdu poetry.",
     "city": "Lucknow",
     "interests": [
@@ -250,7 +269,8 @@
     "id": 20,
     "name": "Manav",
     "age": 22,
-    "photo": "https://picsum.photos/seed/profile20/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=15",
     "bio": "Will beat you at table tennis.",
     "city": "VIT Vellore",
     "interests": [
@@ -263,7 +283,8 @@
     "id": 21,
     "name": "Nisha",
     "age": 23,
-    "photo": "https://picsum.photos/seed/profile21/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=28",
     "bio": "Plants are my roommates.",
     "city": "Mysuru",
     "interests": [
@@ -276,7 +297,8 @@
     "id": 22,
     "name": "Reyansh",
     "age": 24,
-    "photo": "https://picsum.photos/seed/profile22/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=11",
     "bio": "Chasing clear skies with a telescope.",
     "city": "Nagpur",
     "interests": [
@@ -289,7 +311,8 @@
     "id": 23,
     "name": "Kavya",
     "age": 21,
-    "photo": "https://picsum.photos/seed/profile23/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=47",
     "bio": "Debater by day, dancer by evening.",
     "city": "Delhi University",
     "interests": [
@@ -302,7 +325,8 @@
     "id": 24,
     "name": "Samar",
     "age": 27,
-    "photo": "https://picsum.photos/seed/profile24/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=53",
     "bio": "Happiest somewhere above the clouds.",
     "city": "Dehradun",
     "interests": [
@@ -315,7 +339,8 @@
     "id": 25,
     "name": "Aisha",
     "age": 24,
-    "photo": "https://picsum.photos/seed/profile25/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=27",
     "bio": "Designer who judges fonts kindly.",
     "city": "Bhopal",
     "interests": [
@@ -328,7 +353,8 @@
     "id": 26,
     "name": "Om",
     "age": 23,
-    "photo": "https://picsum.photos/seed/profile26/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=62",
     "bio": "Cricket stats are my love language.",
     "city": "Surat",
     "interests": [
@@ -341,7 +367,8 @@
     "id": 27,
     "name": "Naina",
     "age": 26,
-    "photo": "https://picsum.photos/seed/profile27/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=45",
     "bio": "Slow mornings and long walks.",
     "city": "Shimla",
     "interests": [
@@ -354,7 +381,8 @@
     "id": 28,
     "name": "Ira",
     "age": 22,
-    "photo": "https://picsum.photos/seed/profile28/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=26",
     "bio": "Med student looking for a study break.",
     "city": "Manipal",
     "interests": [
@@ -367,7 +395,8 @@
     "id": 29,
     "name": "Harsh",
     "age": 25,
-    "photo": "https://picsum.photos/seed/profile29/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=68",
     "bio": "Weekend rides with no fixed route.",
     "city": "Coimbatore",
     "interests": [
@@ -380,7 +409,8 @@
     "id": 30,
     "name": "Mira",
     "age": 23,
-    "photo": "https://picsum.photos/seed/profile30/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=34",
     "bio": "Salt air, sketchbook, repeat.",
     "city": "Visakhapatnam",
     "interests": [
@@ -393,7 +423,8 @@
     "id": 31,
     "name": "Aarav",
     "age": 24,
-    "photo": "https://picsum.photos/seed/profile31/400/500",
+    "gender": "M",
+    "photo": "https://i.pravatar.cc/500?img=14",
     "bio": "Open source fan and terrible singer.",
     "city": "NIT Trichy",
     "interests": [
@@ -406,7 +437,8 @@
     "id": 32,
     "name": "Pooja",
     "age": 25,
-    "photo": "https://picsum.photos/seed/profile32/400/500",
+    "gender": "W",
+    "photo": "https://i.pravatar.cc/500?img=48",
     "bio": "Ask me about the best fish curry in town.",
     "city": "Mangaluru",
     "interests": [

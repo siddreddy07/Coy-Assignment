@@ -13,7 +13,8 @@ export function ProfileCard({ profile }: { profile: Profile }) {
   const hiddenCount = profile.interests.length - shownInterests.length
 
   return (
-    <article className="mx-auto w-full max-w-80 overflow-hidden rounded-3xl border-2 border-ink bg-background shadow-[4px_4px_0_var(--color-ink)]">
+    <article className="relative mx-auto aspect-4/5 max-h-[calc(100svh-18rem)] min-h-72 w-full max-w-80 overflow-hidden rounded-3xl border-2 border-ink bg-lilac shadow-[4px_4px_0_var(--color-ink)]">
+      {/* the photo covers the whole card */}
       <Image
         src={profile.photo}
         alt={`Photo of ${profile.name}`}
@@ -21,19 +22,20 @@ export function ProfileCard({ profile }: { profile: Profile }) {
         height={500}
         loading="eager"
         unoptimized
-        className="h-[32svh] max-h-72 min-h-44 w-full border-b-2 border-ink bg-lilac object-cover"
+        className="absolute inset-0 size-full object-cover object-top"
       />
 
-      <div className="p-3.5">
-        <h2 className="text-xl font-bold">
+      {/* details sit on the photo, over a dark fade so they stay readable */}
+      <div className="absolute inset-x-0 bottom-0 bg-linear-to-t from-ink via-ink/75 to-transparent p-4 pt-16 text-white">
+        <h2 className="text-2xl font-bold">
           {profile.name}, {profile.age}
         </h2>
-        <p className="mt-1 flex items-center gap-1 text-sm text-grey">
+        <p className="mt-0.5 flex items-center gap-1 text-sm">
           <MapPin className="size-4" aria-hidden="true" />
           {profile.city}
         </p>
-        <p className="mt-2 text-sm">{profile.bio}</p>
-        <ul className="mt-2.5 flex flex-wrap gap-1.5">
+        <p className="mt-1.5 line-clamp-2 text-sm">{profile.bio}</p>
+        <ul className="mt-2.5 flex flex-wrap gap-1.5 text-ink">
           {shownInterests.map((interest, index) => (
             <li
               key={interest}

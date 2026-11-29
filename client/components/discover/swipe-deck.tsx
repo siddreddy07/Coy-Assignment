@@ -4,6 +4,7 @@ import { useEffect, useState } from "react"
 
 import { EmptyState } from "@/components/discover/empty-state"
 import { ProfileCard } from "@/components/discover/profile-card"
+import { ProfileCardSkeleton } from "@/components/discover/profile-card-skeleton"
 import { getFeed } from "@/lib/api"
 import type { Profile } from "@/lib/types"
 
@@ -28,11 +29,7 @@ export function SwipeDeck() {
   }
 
   if (isLoading) {
-    return (
-      <p role="status" className="py-12 text-center text-grey">
-        Loading profiles...
-      </p>
-    )
+    return <ProfileCardSkeleton />
   }
 
   if (hasError) {
@@ -62,5 +59,5 @@ export function SwipeDeck() {
   }
 
   // only one card is shown at a time
-  return <ProfileCard profile={profiles[0]} />
+  return <ProfileCard profile={profiles[12]} />
 }
